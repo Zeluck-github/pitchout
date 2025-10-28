@@ -1,0 +1,5 @@
+lives: 3
+arrow-interval-seconds: 20
+void-threshold: -64.0
+lobby: { }
+arena-spawns: [ ]

@@ -1,0 +1,13 @@
+name: pitchout
+version: '1.0'
+main: fr.zeluck.pitchout.Pitchout
+api-version: '1.21'
+commands:
+  pitchout:
+    description: Commandes administrateur Pitchout
+    usage: /pitchout <start|stop|setlobby|addspawn|clearspawns|reload|info>
+    permission: pitchout.admin
+permissions:
+  pitchout.admin:
+    description: Accès aux commandes Pitchout
+    default: op
